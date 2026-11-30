@@ -1,10 +1,10 @@
 # BÀI LÀM – ĐÁNH GIÁ NĂNG LỰC FRONTEND (K24)
 
 - **Mã đề:** 02
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
+- **Họ tên:*Mai Sơn Việt*
+- **Lớp:*HCM-CNTT1*
+- **Link repository:*https://github.com/VietIT2006/HCM_CNTT1_K24_Frontend_DanhGiaNangLuc*
+- **Hệ điều hành (Windows/macOS):*Windows*
 - **Mã commit P2 đã nộp trước phút 90 (gõ `git log --oneline -1`):**
 - **Phiên bản Node.js (gõ `node -v`):**
 
