@@ -5,7 +5,7 @@
 - **Lớp:*HCM-CNTT1*
 - **Link repository:*https://github.com/VietIT2006/HCM_CNTT1_K24_Frontend_DanhGiaNangLuc*
 - **Hệ điều hành (Windows/macOS):*Windows*
-- **Mã commit P2 đã nộp trước phút 90 (gõ `git log --oneline -1`):**
+- **Mã commit P2 đã nộp trước phút 90 (gõ `git log --oneline -1`):*a75f27e (HEAD -> master) P2: hoàn thành api thêm sửa xoá 4.2*
 - **Phiên bản Node.js (gõ `node -v`):**
 
 ## 4.1. Giao diện danh sách sản phẩm
